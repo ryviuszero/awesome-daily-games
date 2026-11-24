@@ -404,6 +404,7 @@ Daily games receiving notable attention this month.
 - [Bytle](https://jamesl.me/bytle/about.html) — A Wordle-like game where you have to guess the unsigned 8-bit binary number. · [Daily Game Index](https://dailygameindex.com/games/bytle/)
 - [Cagey](https://playcagey.com/en/) — Fill cages with numbers using addition, multiplication, subtraction, and d. · [Daily Game Index](https://dailygameindex.com/games/cagey/)
 - [Calcle](https://calclegame.com/) — Guess the numbers in the equation that equals the result to the right in 5 attempts or less. · [Daily Game Index](https://dailygameindex.com/games/calcle/)
+- [Catdoku](https://catdokugame.com/) — Place one cat in every row, column, and color zone on a shared daily 7×7 grid without letting any two cats touch, even diagonally.
 - [Chromori](https://chromori.com/) — Swipe to slide tiles, merge matching colors, and solve the board in as few moves as possible. · [Daily Game Index](https://dailygameindex.com/games/chromori/)
 - [CityQ](https://flightq.app/cityq) — Fill a 3×3 grid where every city must fit its row and column category — rarer correct picks score better. · [Daily Game Index](https://dailygameindex.com/games/cityq/)
 - [ClashRoyaleDLE](https://clashroyaledle.com/) — Solve a daily Clash Royale card guessing game across Classic, Pixel, Emoji, Description, and Higher or Lower. · [Daily Game Index](https://dailygameindex.com/games/clashroyaledle/)
