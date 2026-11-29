@@ -378,6 +378,7 @@ Daily games receiving notable attention this month.
 - [Zigzag](https://greatest.games/g/zigzag) — Solve Zigzag: Make valid words by picking a letter tile from each column. · [Daily Game Index](https://dailygameindex.com/games/zigzag/)
 - [ਪੰਜਾਬੀ puzzle](https://punjabipuzzle.netlify.app/) — Guess the Punjabi word in this Punjabi-language Wordle-style puzzle. · [Daily Game Index](https://dailygameindex.com/games/puzzle/)
 - [言葉で遊ぼう Kotobade Asobou](https://taximanli.github.io/kotobade-asobou/) — Solve the Japanese-language Wordle-style word puzzle presented each day. · [Daily Game Index](https://dailygameindex.com/games/kotobade-asobou/)
+- [Middle Word](https://middleword.games/hint) — Guess the hidden English word alphabetically between two guide words in 10 tries, with daily puzzle, spoiler-free hints, and archive.
 
 ## Math & Logic
 
