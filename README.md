@@ -34,6 +34,7 @@ Daily games receiving notable attention this month.
 - [TimeGuessr](https://timeguessr.com/) — Guess where and when historic photos were taken. · [Daily Game Index](https://dailygameindex.com/games/timeguessr/)
 - [putt.day](https://putt.day/) — Rotate or zoom the course to inspect the route, obstacles and position of the hole. · [Daily Game Index](https://dailygameindex.com/games/putt-day/)
 - [Scrandle](https://scrandle.com/) — Choose between two pieces of scran and predict which one received the stronger public verdict, round after round. · [Daily Game Index](https://dailygameindex.com/games/scrandle/)
+- [Play Color by Number](https://playcolorbynumber.com/) — Complete a shared daily pixel or smooth vector color-by-number painting in the browser, with curated art, nature, and mystery palettes.
 - [LinkedIn - Wend](https://www.linkedin.com/games/wend/) — Connect letters in a grid to uncover the hidden words. · [Daily Game Index](https://dailygameindex.com/games/linkedin-wend/)
 - [LinkedIn Patches](https://www.linkedin.com/games/patches/) — Patches is a spatial logic puzzle where you complete every shape in the grid based on a set of clues. · [Daily Game Index](https://dailygameindex.com/games/linkedin-patches/)
 - [LinkedIn - Zip](https://www.linkedin.com/games/zip) — Plot a path through the grid while passing through each number in order. · [Daily Game Index](https://dailygameindex.com/games/linkedin-zip/)
