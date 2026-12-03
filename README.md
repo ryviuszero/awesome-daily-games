@@ -1001,6 +1001,7 @@ Daily games receiving notable attention this month.
 - [Marathondle](https://marathondle.com/) — In Marathondle, guess the weapon in 5 tries. · [Daily Game Index](https://dailygameindex.com/games/marathondle/)
 - [MCdle Mobs](https://www.mcdle.net/mob) — In MCdle Mobs, guess the mob of the day. · [Daily Game Index](https://dailygameindex.com/games/mcdle/)
 - [Minecraftle](https://minecraftle.zachmanson.com/) — Guess the crafting recipe from the game Minecraft. · [Daily Game Index](https://dailygameindex.com/games/minecraftle/)
+- [Minellions](https://minellions.com/) — Answer seven daily Minecraft 1.21+ prompts with the rarest valid mob, block, biome, item, enchantment, or redstone component to dig deeper toward Bedrock.
 - [Overwatchdle](https://www.overwatchdle.net/) — Daily guess Overwatch heroes with clues, ultimates, abilities, pixels, and more. · [Daily Game Index](https://dailygameindex.com/games/overwatchdle/)
 - [Owdle](https://owdle.guessing.day/) — Guess the Overwatch hero and get hints with each attempt. · [Daily Game Index](https://dailygameindex.com/games/owdle/)
 - [Pikadoku](https://pikadoku.dentotino.com/) — Try and guess today's PIKADOKU Puzzle. · [Daily Game Index](https://dailygameindex.com/games/pikadoku/)
