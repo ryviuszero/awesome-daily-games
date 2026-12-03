@@ -936,6 +936,7 @@ Daily games receiving notable attention this month.
 - [More or Less Game](https://moreorlessgame.org/) — Solve exciting Higher or Lower games. · [Daily Game Index](https://dailygameindex.com/games/more-or-less-game/)
 - [Nodes](https://www.nodes-game.com/) — Relax and connect the dots in Nodes, a daily puzzle game of triangles and art. · [Daily Game Index](https://dailygameindex.com/games/nodes/)
 - [palette.stoop.games](https://palette.stoop.games/) — In palettestoopgames, mix the sliders to match it. · [Daily Game Index](https://dailygameindex.com/games/palette-stoop-games/)
+- [Perceptle.io](https://perceptle.io/) — Complete five daily sensory estimation tests (dots, trajectory, angle, audio tempo, line split), plus Unlimited practice, 100-HP Survival, and silent visual illusions in Perceptle Lab.
 - [Pips](https://www.nytimes.com/games/pips) — Find the right spot for every domino in this relaxing game for all skill levels. · [Daily Game Index](https://dailygameindex.com/games/pips/)
 - [Planespottle](https://planespottle.net/) — Identify the make, type, and airline from a zoomed-in photo in 5 guesses or less. · [Daily Game Index](https://dailygameindex.com/games/planespottle/)
 - [Price Games](https://price.games/) — In Price Games, guess the price of real products. · [Daily Game Index](https://dailygameindex.com/games/price-games/)
