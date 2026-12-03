@@ -827,6 +827,7 @@ Daily games receiving notable attention this month.
 ### More Science & Nature Games
 
 - [Adoptle](https://tryhardguides.com/adoptle/) — Study a real shelter pet portrait and deduce the animal’s name in six guesses, using letter-position feedback after every valid entry. · [Daily Game Index](https://dailygameindex.com/games/adoptle/)
+- [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) — Draw truss bridges of timber, rope, iron, and steel and run trains over them in a daily bridge challenge with live stress colours, slow-motion failure replays, and 60 railway levels.
 - [Disordle](https://disordle.com/) — Identify the disorder from a patient's symptoms in 8 guesses or fewer. · [Daily Game Index](https://dailygameindex.com/games/disordle/)
 - [Elemingle](https://elemingle.com/) — The daily chemistry game where you have to find the Mystery Element by swiping through the periodic table. · [Daily Game Index](https://dailygameindex.com/games/elemingle/)
 - [Poopguessr](https://poopguessr.com/) — A daily game: guess which animal dealt it. · [Daily Game Index](https://dailygameindex.com/games/poopguessr/)
@@ -1034,6 +1035,7 @@ Daily games receiving notable attention this month.
 
 - [Daily](https://playdaily.org/) — Choose among six rotating puzzles and play in casual or competitive mode. · [Daily Game Index](https://dailygameindex.com/games/daily/)
 - [Guess The Phrase](https://guessthephrase.xyz/) — In Guess The Phrase, guess the Phrase. · [Daily Game Index](https://dailygameindex.com/games/guess-the-phrase/)
+- [Star Against the Dark](https://antgames.ai/play/star-against-the-dark/) — Play as a newborn star whipping orbiting worlds into enemies in a seeded daily run across five epochs and five multi-phase bosses.
 
 ## About
 
