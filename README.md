@@ -623,6 +623,7 @@ Daily games receiving notable attention this month.
 - [The Wiki Game Daily](https://www.thewikigamedaily.com/) — Navigate from one Wikipedia page to another in as few clicks as possible. · [Daily Game Index](https://dailygameindex.com/games/the-wiki-game-daily/)
 - [TimeSwipe](https://play.timeswipe.fun/) — Timeswipe is a trivia game where you have to guess if an event occurred before or after a given year. · [Daily Game Index](https://dailygameindex.com/games/timeswipe/)
 - [Top 5](https://topfivetrivia.com/) — A daily trivia game in which players guess the top five results of a given topic. · [Daily Game Index](https://dailygameindex.com/games/top-5/)
+- [Tributillion](https://tributillion.com/) — Daily Hunger Games rare-answer trivia game with 7 timed prompts, Unlimited packs, and 1v1 duels.
 - [Typecasted](https://www.typecasted.xyz/) — Chain movies and actors together in Endless, or solve the daily Make the Cut puzzle - connect Film X to Film Y in as few links as possible. · [Daily Game Index](https://dailygameindex.com/games/typecasted/)
 
 ## History
