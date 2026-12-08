@@ -586,6 +586,7 @@ Daily games receiving notable attention this month.
 
 - [AITA Guesser](https://muhashi.com/aita-guesser/) — Guess the verdict of Reddit AITA posts. · [Daily Game Index](https://dailygameindex.com/games/aita-guesser/)
 - [Chain Reaction](https://play.chainivore.com/) — Guess a mystery chain from five clues. · [Daily Game Index](https://dailygameindex.com/games/chain-reaction/)
+- [Cliffle](https://cliffle.app/) — Guess an answer as close to Rank #10 as possible across seven daily Top-10 lists without going over and falling off the cliff; includes Unlimited and Cliff Rush modes.
 - [Concludle](https://tryhardguides.com/concludle/) — Read the first clue, guess what it is, and pull the next clue when stuck, solving in as few as possible. · [Daily Game Index](https://dailygameindex.com/games/concludle/)
 - [Daily Fact or Fiction](https://dailyfactorfiction.com/) — Click on one of the Fact or Fiction buttons and learn the correct answer immediately. · [Daily Game Index](https://dailygameindex.com/games/daily-fact-or-fiction/)
 - [Daily Orbs](https://dailyorbs.com/) — Solve four daily trivia puzzles with different topics to collect six orbs. · [Daily Game Index](https://dailygameindex.com/games/daily-orbs/)
