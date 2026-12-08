@@ -85,6 +85,7 @@ Daily games receiving notable attention this month.
 - [Betweenle](https://betweenle.com/) — Guess the secret word hidden between other words. · [Daily Game Index](https://dailygameindex.com/games/betweenle/)
 - [Blossom](https://www.merriam-webster.com/games/blossom-word-game) — Blossom is a word game in which you use seven letters to make only 12 words. · [Daily Game Index](https://dailygameindex.com/games/blossom/)
 - [Boggdle](https://simenmh.com/boggdle/) — Search for the 3 words you can find in the Boggle grid. · [Daily Game Index](https://dailygameindex.com/games/boggdle/)
+- [Bonus Puzzles](https://bonuspuzzles.com/) — Six independent free daily and unlimited word, 3x3 grouping, letter-trail, and crossword games with no sign-up required.
 - [Bonza](https://www.netflix.com/tudum/puzzled/bonza/daily) — Solve Bonza Daily Puzzle Game on Tudum. · [Daily Game Index](https://dailygameindex.com/games/bonza/)
 - [Bookli](https://bookli.co.uk/) — Figure out the words that make up a piece of text from a classic novel. · [Daily Game Index](https://dailygameindex.com/games/bookli/)
 - [Bracket city](https://www.theatlantic.com/games/bracket-city/) — Solve nested clues to reveal a satisfying fact about this day in history. · [Daily Game Index](https://dailygameindex.com/games/bracket-city/)
