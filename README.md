@@ -1034,6 +1034,7 @@ Daily games receiving notable attention this month.
 
 - [Daily](https://playdaily.org/) — Choose among six rotating puzzles and play in casual or competitive mode. · [Daily Game Index](https://dailygameindex.com/games/daily/)
 - [Guess The Phrase](https://guessthephrase.xyz/) — In Guess The Phrase, guess the Phrase. · [Daily Game Index](https://dailygameindex.com/games/guess-the-phrase/)
+- [CortexTest](https://cortextest.com/) - Free online cognitive, spatial & sensory tests: Paper Folding, 3D Rotation, Corsi Blocks, Dual N-Back, F1 Reaction, Stroop, Illusions, and Brain FPS.
 
 ## About
 
