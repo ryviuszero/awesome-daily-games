@@ -599,6 +599,7 @@ Daily games receiving notable attention this month.
 - [Foreign Trivia](https://foreigntrivia.com/) — Build a streak, replay a growing archive of past puzzles, or practice any language. · [Daily Game Index](https://dailygameindex.com/games/foreign-trivia/)
 - [GuessTen](https://www.guessten.com/) — Guess the top ten entries of today's category. · [Daily Game Index](https://dailygameindex.com/games/guessten/)
 - [Jeopardy 6](https://www.jeopardy.com/play/j6) — Answer the extra clue written for each Jeopardy category. · [Daily Game Index](https://dailygameindex.com/games/jeopardy-6/)
+- [Kabloom Game](https://kabloomgame.com/) — Answer seven themed volcano trivia questions in a row without repeating an answer, with a shared daily climb, free unlimited practice, untimed Chill Mode, and five languages.
 - [Learnle](https://learnle.net/) — Learn every day the featured fact by trying to guess it. · [Daily Game Index](https://dailygameindex.com/games/learnle/)
 - [LinguaBoard](https://www.machinetranslation.com/games/linguaboard) — Match languages to a 3x3 grid based on linguistics, script, and translation facts. · [Daily Game Index](https://dailygameindex.com/games/linguaboard/)
 - [LinkedIn - Pinpoint](https://www.linkedin.com/games/pinpoint) — Uncover the hidden connection in this thought-provoking word pattern game. · [Daily Game Index](https://dailygameindex.com/games/linkedin-pinpoint/)
@@ -624,7 +625,6 @@ Daily games receiving notable attention this month.
 - [TimeSwipe](https://play.timeswipe.fun/) — Timeswipe is a trivia game where you have to guess if an event occurred before or after a given year. · [Daily Game Index](https://dailygameindex.com/games/timeswipe/)
 - [Top 5](https://topfivetrivia.com/) — A daily trivia game in which players guess the top five results of a given topic. · [Daily Game Index](https://dailygameindex.com/games/top-5/)
 - [Typecasted](https://www.typecasted.xyz/) — Chain movies and actors together in Endless, or solve the daily Make the Cut puzzle - connect Film X to Film Y in as few links as possible. · [Daily Game Index](https://dailygameindex.com/games/typecasted/)
-
 ## History
 
 ### Recommended
