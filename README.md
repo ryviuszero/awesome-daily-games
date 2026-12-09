@@ -987,6 +987,7 @@ Daily games receiving notable attention this month.
 - [Dbdle](https://dbdle.net/classic) — Test your skills, guess right, and emerge victorious in the survival horror experience. · [Daily Game Index](https://dailygameindex.com/games/dbdle/)
 - [Deadlockle](https://deadlockle.com/) — Guess the hero by attributes, ability icon, item, voice line conversation, or cropped mugshot. · [Daily Game Index](https://dailygameindex.com/games/deadlockle/)
 - [DLDE](https://www.dlde.app/) — Solve daily Deadlock Wordle-style puzzles and guess heroes, items, abilities, quotes, emojis, and splash art. · [Daily Game Index](https://dailygameindex.com/games/dlde/)
+- [Fortrillion](https://fortrillion.com/) — Daily and free Unlimited Fortnite rare-answer trivia across 212 prompts, 6 dedicated category packs, Opposite Crowd mode, and 1v1 challenge links.
 - [Framedle](https://framedle.com/) — Use your Warframe knowledge to figure out the mystery Warframe in as few guesses as possible. · [Daily Game Index](https://dailygameindex.com/games/framedle/)
 - [Gamedle Classic](https://www.gamedle.wtf/classic) — Guess the video game from its official cover. · [Daily Game Index](https://dailygameindex.com/games/gamedle-classic/)
 - [Gamedle Keywords](https://www.gamedle.wtf/keywords) — Spot the game only from keyword clues. · [Daily Game Index](https://dailygameindex.com/games/gamedle-keywords/)
