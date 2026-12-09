@@ -1008,6 +1008,7 @@ Daily games receiving notable attention this month.
 - [Pokegrid](https://pokegrid.net/) — Complete your grid using Pokemon from any generation and earn rarity points for unique picks. · [Daily Game Index](https://dailygameindex.com/games/pokegrid/)
 - [Pokelingo](https://pokelingo.io/riddle) — Look up any Pokémon, move, or type across nine languages. · [Daily Game Index](https://dailygameindex.com/games/pokelingo/)
 - [Pokerating](https://pokerating.com/home) — Guess an unknown Pokemon based on its in game information and its popularity. · [Daily Game Index](https://dailygameindex.com/games/pokerating/)
+- [PokeSort](https://pokesort.org/) — Daily and unlimited 4×4 Pokémon grouping puzzle with pixel sprites, zero-penalty overlap checks, and a 6-Pokémon Chain ordering mode.
 - [Power Scadle](https://powerscadle.com/) — In Power Scadle, figure out who the strongest is. · [Daily Game Index](https://dailygameindex.com/games/power-scadle/)
 - [Rivalsdle](https://www.rivalsdle.net/) — Daily guess Marvel Rivals heroes with clues, abilities, quotes, origins, and more. · [Daily Game Index](https://dailygameindex.com/games/rivalsdle/)
 - [Royaledle](https://royaledle.com/) — Guess a Clash Royale card from clues, emojis, pixel images, and descriptions. · [Daily Game Index](https://dailygameindex.com/games/royaledle/)
