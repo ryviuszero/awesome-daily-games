@@ -106,6 +106,7 @@ Daily games receiving notable attention this month.
 - [ClickWord](https://clickword.org/) — In ClickWord, build words to score. · [Daily Game Index](https://dailygameindex.com/games/clickword/)
 - [ClueCrush](https://cluecrush.games/) — Find four groups of four words that share a hidden connection. · [Daily Game Index](https://dailygameindex.com/games/cluecrush/)
 - [ClueDay](https://clueday.com/) — Get 5 clues to guess the mystery word. · [Daily Game Index](https://dailygameindex.com/games/clueday/)
+- [Cluedle.org](https://cluedle.org/) — Free daily and unlimited 5-clue progressive deduction ("Be More Specific") and zero-lag 1-word clue association game with a 60-day UTC archive and 1v1 duels.
 - [Clueless](https://lessgames.com/clueless) — Find the secret word hidden by Clueless. · [Daily Game Index](https://dailygameindex.com/games/clueless/)
 - [Cluewords](https://wordnerd.co/cluewords/) — Solve the clues to find the hidden words. · [Daily Game Index](https://dailygameindex.com/games/cluewords/)
 - [Clume](https://playclume.com/) — Reveal clues, make guesses, and solve the daily hidden word in ten chances. · [Daily Game Index](https://dailygameindex.com/games/clume/)
