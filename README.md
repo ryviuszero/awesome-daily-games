@@ -606,6 +606,7 @@ Daily games receiving notable attention this month.
 - [On the Record](https://www.washingtonpost.com/games/news-quiz/) — Answer fill-in-the-blank and multiple-choice questions about quotes drawn from the week's news, earning points with optional hints. · [Daily Game Index](https://dailygameindex.com/games/on-the-record/)
 - [Peekpedia](https://www.peekpedia.com/) — Guess the Wikipedia article from five images, progressively revealed. · [Daily Game Index](https://dailygameindex.com/games/peekpedia/)
 - [Peerkle](https://mincalc.com/peerkle) — Order eight items along a hidden axis (sleep hours, release year, whatever today's is) low to high, in five tries. · [Daily Game Index](https://dailygameindex.com/games/peerkle/)
+- [PlayHerdict](https://playherdict.com/) — Slide to predict the crowd's most popular numerical answer across a 7-question daily consensus round, free 608-prompt unlimited mode, 4 free themed packs, and 1v1 friend duels.
 - [PopCultured](https://histordle.com/popcultured/) — Six tries to guess which year movies, TV shows, books, video games, and songs released. · [Daily Game Index](https://dailygameindex.com/games/popcultured/)
 - [PricedIn](https://pricedin.online/) — A daily trivia game where you guess the historical prices of iconic items across the decades. · [Daily Game Index](https://dailygameindex.com/games/pricedin/)
 - [Propagandle](https://propagandle.com/) — Distinguish real propaganda from fabricated examples. · [Daily Game Index](https://dailygameindex.com/games/propagandle/)
