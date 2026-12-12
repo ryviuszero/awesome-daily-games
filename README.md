@@ -610,6 +610,7 @@ Daily games receiving notable attention this month.
 - [PricedIn](https://pricedin.online/) — A daily trivia game where you guess the historical prices of iconic items across the decades. · [Daily Game Index](https://dailygameindex.com/games/pricedin/)
 - [Propagandle](https://propagandle.com/) — Distinguish real propaganda from fabricated examples. · [Daily Game Index](https://dailygameindex.com/games/propagandle/)
 - [Quintalist](https://www.quintalist.com/) — Correctly answer the Daily Question in 5 tries or fewer. · [Daily Game Index](https://dailygameindex.com/games/quintalist/)
+- [Quorbit](https://iquorbit.com/) — Eight daily India & world trivia questions including Syzygy, plus a separate Rings connections puzzle. Free, browser-only, no sign-up.
 - [Quiple](https://www.quiple.xyz/random.html) — Match boxes and challenge your knowledge. · [Daily Game Index](https://dailygameindex.com/games/quiple/)
 - [Quizl](https://quizl.io/) — Answer 5 multiple-choice trivia questions, each with 4 options, spanning a mix of topics. · [Daily Game Index](https://dailygameindex.com/games/quizl/)
 - [Rankle](https://www.rankle.app/) — In Rankle, rank 6 things in 4 guesses. · [Daily Game Index](https://dailygameindex.com/games/rankle/)
