@@ -991,6 +991,7 @@ Daily games receiving notable attention this month.
 - [Gamedle Classic](https://www.gamedle.wtf/classic) — Guess the video game from its official cover. · [Daily Game Index](https://dailygameindex.com/games/gamedle-classic/)
 - [Gamedle Keywords](https://www.gamedle.wtf/keywords) — Spot the game only from keyword clues. · [Daily Game Index](https://dailygameindex.com/games/gamedle-keywords/)
 - [Genshindle](https://us.genshindle.com/) — Guess the character from Genshin Impact. · [Daily Game Index](https://dailygameindex.com/games/genshindle/)
+- [GTA6dle](https://gta6dle.app/) — A daily six-clue GTA crossword: place letter tiles from a rack instead of typing, answers cross and lock together, and a 108-card deck rewards every closed grid.
 - [GuessThe.Game](https://guessthe.game/) — Name the game shown in the screenshots in 6 guesses or less. · [Daily Game Index](https://dailygameindex.com/games/guessthe-game/)
 - [Harrypotterdle](https://harrypotterdle.com/) — A daily Harry Potter guessing game with character, quote, spell, and description puzzles. · [Daily Game Index](https://dailygameindex.com/games/harrypotterdle/)
 - [HOTSdle](https://hotsdle.zgame.studio/) — Guess the daily hero from Heroes of the Storm. · [Daily Game Index](https://dailygameindex.com/games/hotsdle/)
