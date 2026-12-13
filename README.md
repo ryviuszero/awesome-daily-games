@@ -590,6 +590,7 @@ Daily games receiving notable attention this month.
 - [Daily Fact or Fiction](https://dailyfactorfiction.com/) — Click on one of the Fact or Fiction buttons and learn the correct answer immediately. · [Daily Game Index](https://dailygameindex.com/games/daily-fact-or-fiction/)
 - [Daily Orbs](https://dailyorbs.com/) — Solve four daily trivia puzzles with different topics to collect six orbs. · [Daily Game Index](https://dailygameindex.com/games/daily-orbs/)
 - [Daily Tens](https://dailytens.com/) — Name the ten entries that belong at the top of today's category, working from broad recall toward a complete ranked list. · [Daily Game Index](https://dailygameindex.com/games/daily-tens/)
+- [Daily360.io](https://daily360.io/) — Lock single-use blind wagers (10–80 points) on 8 daily typed general-knowledge trivia rounds toward a 360 max score, plus Unlimited mode, 200-day archive, and 1v1 seed battles.
 - [Disorderly](https://playdisorderly.com/) — See if you can put these groups in the right order by their date, size, value, population, location, score, earnings, duration, and many many more. · [Daily Game Index](https://dailygameindex.com/games/disorderly/)
 - [Emoji Quiz - Video Games](https://www.emojiquiz.net/games) — In Emoji Quiz - Video Games, can you guess today's game. · [Daily Game Index](https://dailygameindex.com/games/emoji-quiz-video-games/)
 - [Eruptle](https://eruptle.app/) — Use the day's prompt to guess all ten requested answers. · [Daily Game Index](https://dailygameindex.com/games/eruptle/)
