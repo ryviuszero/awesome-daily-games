@@ -1034,6 +1034,7 @@ Daily games receiving notable attention this month.
 
 - [Daily](https://playdaily.org/) — Choose among six rotating puzzles and play in casual or competitive mode. · [Daily Game Index](https://dailygameindex.com/games/daily/)
 - [Guess The Phrase](https://guessthephrase.xyz/) — In Guess The Phrase, guess the Phrase. · [Daily Game Index](https://dailygameindex.com/games/guess-the-phrase/)
+- [Qbdimes](https://qbdimes.com/) - Play QB Dimes online free: read NFL defenses in Daily 5, grind Unlimited Mode with No-INT streaks, master Anti-Blitz Drills, and aim for a 158.
 
 ## About
 
