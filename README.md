@@ -789,6 +789,7 @@ Daily games receiving notable attention this month.
 - [Futdoku](https://flagdoku.com/futdoku-search.html) — Guess 9 soccer players that fill the FUTDOKU grid. · [Daily Game Index](https://dailygameindex.com/games/futdoku/)
 - [I Called Game](https://icalledgame.hoopgrids.com/) — Identify teams, coaches, players, and key moments from historic games. · [Daily Game Index](https://dailygameindex.com/games/i-called-game/)
 - [Kickoff League](https://kickoffleague.com/) — Figure out how the goals in today's soccer match were scored. · [Daily Game Index](https://dailygameindex.com/games/kickoff-league/)
+- [Krillion Sports](https://krillionsports.com/) — Answer seven daily rare-answer sports trivia prompts across NBA, NFL, Soccer, MLB, NHL, Tennis, Olympics, and Rugby, where obscure correct answers score higher than obvious picks.
 - [Liftdle](https://liftdle.com/) — Solve Liftdle, the daily fitness guessing game where you guess gym exercises using clues like muscle group, equipment, movement pattern, reps, and training goal. · [Daily Game Index](https://dailygameindex.com/games/liftdle/)
 - [LinkyGrid - World Cup](https://www.linkygrid.com/worldcup?difficulty=easy) — Draw links between footballers who played with or against each other in World Cup matches. · [Daily Game Index](https://dailygameindex.com/games/linkygrid-world-cup/)
 - [LoLdle](https://loldle.net/) — Daily guess League Of Legends champions with clues, random quotes, emojis, spell icons. · [Daily Game Index](https://dailygameindex.com/games/loldle/)
