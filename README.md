@@ -535,6 +535,7 @@ Daily games receiving notable attention this month.
 - [Foodie Game](https://www.foodiegame.org/) — Identify which country each featured dish comes from. · [Daily Game Index](https://dailygameindex.com/games/foodie-game/)
 - [GeoConnections](https://geoconnections.net/) — Challenge your geography knowledge with Geo Connections, a daily puzzle game where you connect countries, flags, and landmarks to reveal hidden relationships. · [Daily Game Index](https://dailygameindex.com/games/geoconnections/)
 - [Geografind](https://coffeefirst.games/geografind) — Guess the mystery country using interactive map clues—continents fade, directional hints guide you, and every guess gets you closer. · [Daily Game Index](https://dailygameindex.com/games/geografind/)
+- [GeoKrillion](https://geokrillion.com/) — Name the rarest valid country across seven timed daily geography prompts on an interactive world map, scored by answer rarity up to 7,000m.
 - [Globeiku](https://www.globeiku.com/) — Guess the country from real-world stats like GDP, population, and languages. · [Daily Game Index](https://dailygameindex.com/games/globeiku/)
 - [Globle Capitals](https://globle-capitals.com/) — Use your geography skills to find the Mystery Capital City. · [Daily Game Index](https://dailygameindex.com/games/globle-capitals/)
 - [Guess The Menu](https://www.guessthemenu.com/) — Match real menu items to restaurants from around the world. · [Daily Game Index](https://dailygameindex.com/games/guess-the-menu/)
