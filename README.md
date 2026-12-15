@@ -624,6 +624,7 @@ Daily games receiving notable attention this month.
 - [TimeSwipe](https://play.timeswipe.fun/) — Timeswipe is a trivia game where you have to guess if an event occurred before or after a given year. · [Daily Game Index](https://dailygameindex.com/games/timeswipe/)
 - [Top 5](https://topfivetrivia.com/) — A daily trivia game in which players guess the top five results of a given topic. · [Daily Game Index](https://dailygameindex.com/games/top-5/)
 - [Typecasted](https://www.typecasted.xyz/) — Chain movies and actors together in Endless, or solve the daily Make the Cut puzzle - connect Film X to Film Y in as few links as possible. · [Daily Game Index](https://dailygameindex.com/games/typecasted/)
+- [Unkrillion](https://krillionreverse.com/) — Reverse trivia daily game where you get the answer first and write the rarest fitting prompt in 60 seconds, with a 70-day UTC archive, unlimited mode, and 1v1 challenge links.
 
 ## History
 
