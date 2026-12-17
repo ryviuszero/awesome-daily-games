@@ -829,6 +829,7 @@ Daily games receiving notable attention this month.
 - [Adoptle](https://tryhardguides.com/adoptle/) — Study a real shelter pet portrait and deduce the animal’s name in six guesses, using letter-position feedback after every valid entry. · [Daily Game Index](https://dailygameindex.com/games/adoptle/)
 - [Disordle](https://disordle.com/) — Identify the disorder from a patient's symptoms in 8 guesses or fewer. · [Daily Game Index](https://dailygameindex.com/games/disordle/)
 - [Elemingle](https://elemingle.com/) — The daily chemistry game where you have to find the Mystery Element by swiping through the periodic table. · [Daily Game Index](https://dailygameindex.com/games/elemingle/)
+- [Guess The Animal](https://guesstheanimalgame.com/) — Identify the daily mystery species from Linnaean taxonomy clues, real wildlife photographs, and field-recorded animal calls across 365 animals.
 - [Poopguessr](https://poopguessr.com/) — A daily game: guess which animal dealt it. · [Daily Game Index](https://dailygameindex.com/games/poopguessr/)
 
 ## Art & Culture
