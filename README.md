@@ -682,6 +682,7 @@ Daily games receiving notable attention this month.
 - [Harmonies](https://harmonies.io/) — Solve Harmonies, the daily music connections game. · [Daily Game Index](https://dailygameindex.com/games/harmonies/)
 - [Heardle 2020's](https://20s.heardledecades.com/) — Your daily dose of Name That Tune - The 2020s Edition. · [Daily Game Index](https://dailygameindex.com/games/heardle-2020-s/)
 - [Heardle Daily](https://www.heardle.info/daily/) — Listen to a song clip and guess the song in no more than six attempts. · [Daily Game Index](https://dailygameindex.com/games/heardle-daily/)
+- [Melodillion](https://melodillion.io/) — Answer 7 daily music prompts in 25 seconds each, such as naming a British rock band; any correct answer counts, but rarer answers score more.
 - [MeloGuessr](https://meloguessr.com/) — Listen, guess the artist origin, and challenge your friends on a world map. · [Daily Game Index](https://dailygameindex.com/games/meloguessr/)
 - [Music Clues](https://musiclues.space/music) — Group 16 songs into 4 hidden categories. · [Daily Game Index](https://dailygameindex.com/games/music-clues/)
 - [MusicVidle](https://www.musicvidle.com/) — Guess a daily song based on 6 stills from its music video. · [Daily Game Index](https://dailygameindex.com/games/musicvidle/)
