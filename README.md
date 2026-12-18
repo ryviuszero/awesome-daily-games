@@ -536,6 +536,7 @@ Daily games receiving notable attention this month.
 - [GeoConnections](https://geoconnections.net/) — Challenge your geography knowledge with Geo Connections, a daily puzzle game where you connect countries, flags, and landmarks to reveal hidden relationships. · [Daily Game Index](https://dailygameindex.com/games/geoconnections/)
 - [Geografind](https://coffeefirst.games/geografind) — Guess the mystery country using interactive map clues—continents fade, directional hints guide you, and every guess gets you closer. · [Daily Game Index](https://dailygameindex.com/games/geografind/)
 - [Globeiku](https://www.globeiku.com/) — Guess the country from real-world stats like GDP, population, and languages. · [Daily Game Index](https://dailygameindex.com/games/globeiku/)
+- [Globillion](https://globillion.io/) — Answer seven daily geography prompts in 25 seconds each, aiming for valid but rare countries, cities, rivers, or other places to score up to 100 points per round.
 - [Globle Capitals](https://globle-capitals.com/) — Use your geography skills to find the Mystery Capital City. · [Daily Game Index](https://dailygameindex.com/games/globle-capitals/)
 - [Guess The Menu](https://www.guessthemenu.com/) — Match real menu items to restaurants from around the world. · [Daily Game Index](https://dailygameindex.com/games/guess-the-menu/)
 - [Headline](https://www.fromthethink.com/headline) — Solve Headline, a daily geography game where you find the place behind the news. · [Daily Game Index](https://dailygameindex.com/games/headline/)
