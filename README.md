@@ -778,6 +778,7 @@ Daily games receiving notable attention this month.
 
 - [ABA League Sportdle](https://sportdle.net/aba-league-wordle) — Solve the daily ABA League player guessing game on Sportdle — Wordle-style clues. · [Daily Game Index](https://dailygameindex.com/games/aba-league-sportdle/)
 - [Basketball 5](https://basketball-5.com/) — Solve daily basketball games like Basketball 5, NBA Grid and NBA Wordle. · [Daily Game Index](https://dailygameindex.com/games/basketball-5/)
+- [Blitzillion](https://blitzillion.io/) — Answer seven 25-second NFL prompts each day by naming valid players, quarterbacks, or teams; rarer answers score more points.
 - [Champdle](https://www.champdle.com/) — Connect them in 4 pairs of 4 and guess which champion uses which build. · [Daily Game Index](https://dailygameindex.com/games/champdle/)
 - [Chrono NFL](https://chrono.quest/nfl.html) — Arrange notable NFL moments in chronological order. · [Daily Game Index](https://dailygameindex.com/games/chrono-nfl/)
 - [Daily Walkoff](https://www.dailywalkoff.com/) — In Daily Walkoff, can you solve them all. · [Daily Game Index](https://dailygameindex.com/games/daily-walkoff/)
