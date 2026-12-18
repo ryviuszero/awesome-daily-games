@@ -803,6 +803,7 @@ Daily games receiving notable attention this month.
 - [putt.day](https://putt.day/) — Rotate or zoom the course to inspect the route, obstacles and position of the hole. · [Daily Game Index](https://dailygameindex.com/games/putt-day/)
 - [Ravel](https://guessandmatch.com/play/categories) — Guess the college football team in fewest tries using match clues. · [Daily Game Index](https://dailygameindex.com/games/ravel/)
 - [Rough Draft](https://roughdraft.hindsightgames.com/) — Rank six athletes by a daily stat - from career numbers to pop culture clout. · [Daily Game Index](https://dailygameindex.com/games/rough-draft/)
+- [Skillion](https://skillion.io/) — Answer seven daily sports prompts in 25 seconds each, aiming for valid but rare athletes, teams, or sports to score up to 100 points per round.
 - [Sportsdle](https://www.sportsdle.com/blog/best-hockey-wordle-games) — Solve NFL Wordle, soccer wordle for Premier League fans, baseball wordle for MLB fans, plus daily NHL, UFC, and F1 guessing games on Sportsdle. · [Daily Game Index](https://dailygameindex.com/games/sportsdle/)
 - [Squishy Billiards](https://squishybilliards.com/) — Clear the table in as few shots as possible while dealing with a slate of pesky ball types. · [Daily Game Index](https://dailygameindex.com/games/squishy-billiards/)
 - [StatPad Game](https://www.statpadgame.com/) — Solve StatPad Game, the daily sports stat grid challenge. · [Daily Game Index](https://dailygameindex.com/games/statpad-game/)
