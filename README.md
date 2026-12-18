@@ -618,6 +618,7 @@ Daily games receiving notable attention this month.
 - [riddl.ing](https://riddl.ing/) — Guess the answer to the handmade daily riddle in five clues. · [Daily Game Index](https://dailygameindex.com/games/riddl-ing/)
 - [Sixth Chain](https://sixthchain.com/) — Identify the correct chain of connected entities in every topic. · [Daily Game Index](https://dailygameindex.com/games/sixth-chain/)
 - [Songdle](https://statt-land-song.ch/songdle) — Solve Songdle - the daily music quiz challenge. · [Daily Game Index](https://dailygameindex.com/games/songdle/)
+- [Soulsillion](https://www.soulsillion.com/) — Name an Elden Ring, Dark Souls, Bloodborne or Sekiro answer to each of seven timed prompts; the fewer players who gave your correct answer, the more it scores.
 - [Spectra](https://spectra.quest/puzzles/53) — Sort the items by deducing the hidden metric. · [Daily Game Index](https://dailygameindex.com/games/spectra/)
 - [TED - Cheat Sheet](https://www.ted.com/games/cheat-sheet) — Answer today's redacted question by investigating each of the clues. · [Daily Game Index](https://dailygameindex.com/games/ted-cheat-sheet/)
 - [The Wiki Game Daily](https://www.thewikigamedaily.com/) — Navigate from one Wikipedia page to another in as few clicks as possible. · [Daily Game Index](https://dailygameindex.com/games/the-wiki-game-daily/)
