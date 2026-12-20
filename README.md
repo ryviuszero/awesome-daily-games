@@ -901,6 +901,7 @@ Daily games receiving notable attention this month.
 - [CodePop](https://codepop.app/) — Crack the secret 4-colour code using logic and clues - a a daily puzzle each day. · [Daily Game Index](https://dailygameindex.com/games/codepop/)
 - [Colordle](https://colordle.ryantanen.com/) — In Colordle, colordle, Guess the hidden Color. · [Daily Game Index](https://dailygameindex.com/games/colordle/)
 - [ColorGuesser](https://colorguesser.com/) — See a color name, choose its appearance on a color wheel, and learn how closely your mental label matches the measured color. · [Daily Game Index](https://dailygameindex.com/games/colorguesser/)
+- [ColorMatching.io](https://colormatching.io/) — Mix 9 studio oil pigments with a palette knife using 38-band Kubelka-Munk physical pigment optics (yellow + blue = true green) and CIEDE2000 scoring across 5 daily shades, 540+ Endless swatches, and 1v1 friend duels.
 - [Coloruno](https://coloruno.io/) — Memorize 5 colors, recreate them from memory, challenge friends, or play the daily colour game. · [Daily Game Index](https://dailygameindex.com/games/coloruno/)
 - [Crayondle](https://crayondle.com/) — Adjust the Red, Green, and Blue sliders to recreate the exact RGB color of today's named crayon in 1 single attempt. · [Daily Game Index](https://dailygameindex.com/games/crayondle/)
 - [Cropple](https://cropple.app/) — Guess the day's image from a tightly cropped clue. · [Daily Game Index](https://dailygameindex.com/games/cropple/)
