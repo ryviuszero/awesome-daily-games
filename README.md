@@ -1034,6 +1034,7 @@ Daily games receiving notable attention this month.
 
 - [Daily](https://playdaily.org/) — Choose among six rotating puzzles and play in casual or competitive mode. · [Daily Game Index](https://dailygameindex.com/games/daily/)
 - [Guess The Phrase](https://guessthephrase.xyz/) — In Guess The Phrase, guess the Phrase. · [Daily Game Index](https://dailygameindex.com/games/guess-the-phrase/)
+- [LudusDex](https://ludusdex.com/) — Curated daily browser puzzle hub with 60+ word, logic, trivia, and geography games plus original daily editions and a browser-local streak checklist.
 
 ## About
 
