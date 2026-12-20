@@ -787,6 +787,7 @@ Daily games receiving notable attention this month.
 - [Footdle](https://footdle.com/) — Identify the mystery football player in twelve tries using position, club. · [Daily Game Index](https://dailygameindex.com/games/footdle/)
 - [Fumbll](https://fumbll.com/) — You get 6 tries to identify the mystery pro football player. · [Daily Game Index](https://dailygameindex.com/games/fumbll/)
 - [Futdoku](https://flagdoku.com/futdoku-search.html) — Guess 9 soccer players that fill the FUTDOKU grid. · [Daily Game Index](https://dailygameindex.com/games/futdoku/)
+- [Goalillion](https://goalillion.com/) — Daily soccer and football rare-answer trivia game with 7 timed prompts where rarer valid picks score up to 100 points.
 - [I Called Game](https://icalledgame.hoopgrids.com/) — Identify teams, coaches, players, and key moments from historic games. · [Daily Game Index](https://dailygameindex.com/games/i-called-game/)
 - [Kickoff League](https://kickoffleague.com/) — Figure out how the goals in today's soccer match were scored. · [Daily Game Index](https://dailygameindex.com/games/kickoff-league/)
 - [Liftdle](https://liftdle.com/) — Solve Liftdle, the daily fitness guessing game where you guess gym exercises using clues like muscle group, equipment, movement pattern, reps, and training goal. · [Daily Game Index](https://dailygameindex.com/games/liftdle/)
