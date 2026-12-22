@@ -616,6 +616,7 @@ Daily games receiving notable attention this month.
 - [Real Bird Fake Bird](https://realbirdfakebird.com/) — From Studio Folly (makers of Gubbins) comes Real Bird Fake Bird, a quirky daily puzzle game where you spot the fakes, aim for high scores. · [Daily Game Index](https://dailygameindex.com/games/real-bird-fake-bird/)
 - [Revealed](https://www.britannica.com/games/revealed) — Guess the daily topic based on its description with redacted words. · [Daily Game Index](https://dailygameindex.com/games/revealed/)
 - [riddl.ing](https://riddl.ing/) — Guess the answer to the handmade daily riddle in five clues. · [Daily Game Index](https://dailygameindex.com/games/riddl-ing/)
+- [Rivallion](https://www.rivallion.com/) — Type a Marvel Rivals hero, costume, ability or map that fits each of seven timed prompts; less obvious correct answers score more.
 - [Sixth Chain](https://sixthchain.com/) — Identify the correct chain of connected entities in every topic. · [Daily Game Index](https://dailygameindex.com/games/sixth-chain/)
 - [Songdle](https://statt-land-song.ch/songdle) — Solve Songdle - the daily music quiz challenge. · [Daily Game Index](https://dailygameindex.com/games/songdle/)
 - [Spectra](https://spectra.quest/puzzles/53) — Sort the items by deducing the hidden metric. · [Daily Game Index](https://dailygameindex.com/games/spectra/)
