@@ -1001,6 +1001,7 @@ Daily games receiving notable attention this month.
 - [Marathondle](https://marathondle.com/) — In Marathondle, guess the weapon in 5 tries. · [Daily Game Index](https://dailygameindex.com/games/marathondle/)
 - [MCdle Mobs](https://www.mcdle.net/mob) — In MCdle Mobs, guess the mob of the day. · [Daily Game Index](https://dailygameindex.com/games/mcdle/)
 - [Minecraftle](https://minecraftle.zachmanson.com/) — Guess the crafting recipe from the game Minecraft. · [Daily Game Index](https://dailygameindex.com/games/minecraftle/)
+- [Otakillion](https://otakillion.io/) — A free daily anime and manga rarity quiz: name series, characters, manga, studios and films across 7 prompts (25 seconds each); rarer valid answers score more.
 - [Overwatchdle](https://www.overwatchdle.net/) — Daily guess Overwatch heroes with clues, ultimates, abilities, pixels, and more. · [Daily Game Index](https://dailygameindex.com/games/overwatchdle/)
 - [Owdle](https://owdle.guessing.day/) — Guess the Overwatch hero and get hints with each attempt. · [Daily Game Index](https://dailygameindex.com/games/owdle/)
 - [Pikadoku](https://pikadoku.dentotino.com/) — Try and guess today's PIKADOKU Puzzle. · [Daily Game Index](https://dailygameindex.com/games/pikadoku/)
