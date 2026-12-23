@@ -312,6 +312,7 @@ Daily games receiving notable attention this month.
 - [Tracell](https://tracellgame.com/) — Solve Tracell, the daily word puzzle where you arrange 2×2 letter grids to uncover hidden phrases. · [Daily Game Index](https://dailygameindex.com/games/tracell/)
 - [Traindle](https://www.traindle.io/) — Build the longest word chain you can in 60 seconds. · [Daily Game Index](https://dailygameindex.com/games/traindle/)
 - [Tridle](https://engaging-data.com/tridle/) — Tridle is a Wordle-like, 5-letter word guessing game where you try to solve three puzzles simultaneously in eight guesses. · [Daily Game Index](https://dailygameindex.com/games/tridle/)
+- [TrioNine](https://trionine.day/) — Sort nine words into three groups of three in a daily 3×3 connections puzzle, with unlimited practice and tutorials.
 - [Triplit](https://triplit.com/) — Guess three words from three clues and three starting letters. · [Daily Game Index](https://dailygameindex.com/games/triplit/)
 - [Truncate](https://truncate.town/) — Spell words to cut off your enemy and conquer their town. · [Daily Game Index](https://dailygameindex.com/games/truncate/)
 - [Twofer Goofer](https://www.merriam-webster.com/games/twofer-goofer) — Use the clue to find the rhyme and solve the puzzle. · [Daily Game Index](https://dailygameindex.com/games/twofer-goofer/)
