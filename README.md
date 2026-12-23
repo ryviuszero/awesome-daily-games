@@ -585,6 +585,7 @@ Daily games receiving notable attention this month.
 ### More Trivia Games
 
 - [AITA Guesser](https://muhashi.com/aita-guesser/) — Guess the verdict of Reddit AITA posts. · [Daily Game Index](https://dailygameindex.com/games/aita-guesser/)
+- [Bookillion](https://bookillion.io/) — Daily books and reading rarity quiz: answer seven 25-second prompts on authors, books, characters, fantasy/romance series, and adaptations, where rarer valid answers score more (10–100 pts, 700 max).
 - [Chain Reaction](https://play.chainivore.com/) — Guess a mystery chain from five clues. · [Daily Game Index](https://dailygameindex.com/games/chain-reaction/)
 - [Concludle](https://tryhardguides.com/concludle/) — Read the first clue, guess what it is, and pull the next clue when stuck, solving in as few as possible. · [Daily Game Index](https://dailygameindex.com/games/concludle/)
 - [Daily Fact or Fiction](https://dailyfactorfiction.com/) — Click on one of the Fact or Fiction buttons and learn the correct answer immediately. · [Daily Game Index](https://dailygameindex.com/games/daily-fact-or-fiction/)
