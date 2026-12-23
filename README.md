@@ -1017,6 +1017,7 @@ Daily games receiving notable attention this month.
 - [Star Wordle](https://www.starwordle.com/) — Solve StarWordle online – the game for Star Wars enthusiasts. · [Daily Game Index](https://dailygameindex.com/games/star-wordle/)
 - [Stardewdle](https://www.stardewdle.com/) — Guess today's mystery crop from Stardew Valley. · [Daily Game Index](https://dailygameindex.com/games/stardewdle/)
 - [Streetfighterdle](https://www.streetfighterdle.net/) — Guess the daily Street Fighter character in as few tries as possible. · [Daily Game Index](https://dailygameindex.com/games/streetfighterdle/)
+- [Teyvillion](https://teyvillion.io/) — Name a Genshin Impact character, weapon, region or dish for seven daily prompts, 25 seconds each; rarer valid answers score more (10–100 points). Unofficial fan game.
 - [Wardle](https://wardlegame.com/en) — Use clues to identify tanks, aircraft, and ships, build streaks, and compare stats. · [Daily Game Index](https://dailygameindex.com/games/wardle/)
 - [Weakdle](https://dentotino.com/weakdle) — In Weakdle, and guess today's Pokemon type. · [Daily Game Index](https://dailygameindex.com/games/weakdle/)
 
