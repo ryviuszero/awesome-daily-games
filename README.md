@@ -1011,6 +1011,7 @@ Daily games receiving notable attention this month.
 - [Power Scadle](https://powerscadle.com/) — In Power Scadle, figure out who the strongest is. · [Daily Game Index](https://dailygameindex.com/games/power-scadle/)
 - [Rivalsdle](https://www.rivalsdle.net/) — Daily guess Marvel Rivals heroes with clues, abilities, quotes, origins, and more. · [Daily Game Index](https://dailygameindex.com/games/rivalsdle/)
 - [Royaledle](https://royaledle.com/) — Guess a Clash Royale card from clues, emojis, pixel images, and descriptions. · [Daily Game Index](https://dailygameindex.com/games/royaledle/)
+- [Siegeillion](https://siegeillion.org/) — Daily Rainbow Six Siege rare-answer trivia: 7 timed prompts where rarer valid picks breach more walls across a 14-map pixel corridor, with live crowd pick % and free archive.
 - [Snapdle](https://snapdle.github.io/) — Guess the card from the game Marvel Snap. · [Daily Game Index](https://dailygameindex.com/games/snapdle/)
 - [Spiredle](https://spiredle.com/) — Guess the daily Slay the Spire card. · [Daily Game Index](https://dailygameindex.com/games/spiredle/)
 - [Squirdle Daily](https://squirdle.fireblend.com/daily.html) — Guess today's pokemon within 9 guesses. · [Daily Game Index](https://dailygameindex.com/games/squirdle-daily/)
