@@ -205,6 +205,7 @@ Daily games receiving notable attention this month.
 - [No Spell Check](https://www.nospellcheck.com/) — Listen to a spoken word and type the correct spelling. · [Daily Game Index](https://dailygameindex.com/games/no-spell-check/)
 - [Noun Sense](https://daily.gametje.com/) — Guess the most common noun that follows them. · [Daily Game Index](https://dailygameindex.com/games/noun-sense/)
 - [Octordle](https://www.merriam-webster.com/games/octordle/) — Put your skills to the test and solve eight word games at once. · [Daily Game Index](https://dailygameindex.com/games/octordle/)
+- [ODDLINK](https://www.oddlink.me/) — Type one word that links two pictures; rarer links score more points.
 - [Oddest 1 Out](https://www.oddest1out.com/) — Find the word that is the outlier in the presented group. · [Daily Game Index](https://dailygameindex.com/games/oddest-1-out/)
 - [Omitten](https://omitten.com/) — Deduce the hidden word from sentence clues. · [Daily Game Index](https://dailygameindex.com/games/omitten/)
 - [Omiword](https://www.omiword.com/) — Form 4 common words by arranging letter tiles that are locked to different. · [Daily Game Index](https://dailygameindex.com/games/omiword/)
