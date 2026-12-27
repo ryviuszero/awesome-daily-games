@@ -584,6 +584,8 @@ Daily games receiving notable attention this month.
 
 ### More Trivia Games
 
+- [Quizoly Daily Challenge](https://quizoly.com/en/defi) - Answer 10 shared general knowledge questions each day; the daily challenge is free.
+
 - [AITA Guesser](https://muhashi.com/aita-guesser/) — Guess the verdict of Reddit AITA posts. · [Daily Game Index](https://dailygameindex.com/games/aita-guesser/)
 - [Chain Reaction](https://play.chainivore.com/) — Guess a mystery chain from five clues. · [Daily Game Index](https://dailygameindex.com/games/chain-reaction/)
 - [Concludle](https://tryhardguides.com/concludle/) — Read the first clue, guess what it is, and pull the next clue when stuck, solving in as few as possible. · [Daily Game Index](https://dailygameindex.com/games/concludle/)
