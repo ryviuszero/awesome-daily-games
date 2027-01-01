@@ -593,6 +593,7 @@ Daily games receiving notable attention this month.
 - [Disorderly](https://playdisorderly.com/) — See if you can put these groups in the right order by their date, size, value, population, location, score, earnings, duration, and many many more. · [Daily Game Index](https://dailygameindex.com/games/disorderly/)
 - [Emoji Quiz - Video Games](https://www.emojiquiz.net/games) — In Emoji Quiz - Video Games, can you guess today's game. · [Daily Game Index](https://dailygameindex.com/games/emoji-quiz-video-games/)
 - [Eruptle](https://eruptle.app/) — Use the day's prompt to guess all ten requested answers. · [Daily Game Index](https://dailygameindex.com/games/eruptle/)
+- [EXIT 101](https://exit101.app/) — Drive an illustrated San Francisco Bay Area highway across 7 timed local trivia prompts each day, scoring double miles for rare answers.
 - [Factle Sports](https://frontofficesports.com/trivia/factle-sports/) — In Factle Sports, guess all five answers in order. · [Daily Game Index](https://dailygameindex.com/games/factle-sports/)
 - [Feudle](https://feudlegame.com/surveys) — Guess the top responses to today’s survey question - which real players answered yesterday. · [Daily Game Index](https://dailygameindex.com/games/feudle/)
 - [Figurdle](https://figurdle.com/) — Guess the famous figure with daily hints. · [Daily Game Index](https://dailygameindex.com/games/figurdle/)
