@@ -117,6 +117,7 @@ Daily games receiving notable attention this month.
 - [Contexto](https://contexto.me/) — Can you guess the secret word with the help of AI. · [Daily Game Index](https://dailygameindex.com/games/contexto/)
 - [Couples](https://www.couples.game/) — Solve Couples, a daily word chain puzzle game. · [Daily Game Index](https://dailygameindex.com/games/couples/)
 - [Couplit](https://couplit.io/) — Solve the daily coupled word scramble. · [Daily Game Index](https://dailygameindex.com/games/couplit/)
+- [Craicle](https://lovetovisitireland.com/craicle/) — Build the funniest sentence from a shared daily fridge of word magnets mixing everyday words with Irish slang and place names, then heart other players' sentences.
 - [CrissWord](https://crissword.com/) — Clues can either be synonyms of the answer or wordplay, sometimes based on general knowledge. · [Daily Game Index](https://dailygameindex.com/games/crissword/)
 - [Crossflip](https://puzzmallow.com/crossflip) — Flip letter tiles to create words that fit today's theme. · [Daily Game Index](https://dailygameindex.com/games/crossflip/)
 - [Crossover](https://www.netflix.com/tudum/puzzled/crossover/daily) — Solve Crossover Daily Puzzle Game on Tudum. · [Daily Game Index](https://dailygameindex.com/games/crossover/)
